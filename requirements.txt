@@ -6,7 +6,7 @@ beautifulsoup4==4.15.0
     # via -r requirements.piptools
 certifi==2026.11.20
     # via requests
-charset-normalizer==3.5.2
+charset-normalizer==3.5.3
     # via requests
 idna==3.20
     # via requests
