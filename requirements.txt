@@ -12,7 +12,7 @@ idna==3.20
     # via requests
 isodate==0.7.2
     # via zeep
-lxml==6.1.3
+lxml==6.2.0
     # via
     #   -r requirements.piptools
     #   zeep
