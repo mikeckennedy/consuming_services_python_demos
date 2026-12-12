@@ -8,7 +8,7 @@ certifi==2026.11.20
     # via requests
 charset-normalizer==3.5.3
     # via requests
-idna==3.20
+idna==3.21
     # via requests
 isodate==0.7.2
     # via zeep
