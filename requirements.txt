@@ -38,5 +38,5 @@ tzdata==2026.6
     # via python-dateutil
 urllib3==2.8.0
     # via requests
-zeep==4.3.3
+zeep==5.0.0
     # via -r requirements.piptools
