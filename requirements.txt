@@ -16,7 +16,7 @@ lxml==6.2.1
     # via
     #   -r requirements.piptools
     #   zeep
-platformdirs==4.15.1
+platformdirs==4.16.0
     # via zeep
 python-dateutil==4.0.0
     # via -r requirements.piptools
